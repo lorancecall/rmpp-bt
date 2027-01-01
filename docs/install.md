@@ -24,8 +24,10 @@ vellum add rmpp-bt
 ## Uninstall
 
 - **Just this add-on:** untick it in rmpp setup and press **Remove unticked installed**, or `vellum del rmpp-bt`.
-- **What stays:** your pairings (kept by BlueZ) and the on/off choice in `/home/root/.config/rmpp-bt`. Delete it by hand to start fresh, or use step 3 of
-  [uninstall.md](https://github.com/lorancecall/rmpp-packages/blob/main/docs/uninstall.md).
+- **What stays:** your pairings (kept by BlueZ) and each keyboard's Type Folio mode choice in
+  `/home/root/.config/rmpp-bt`. Delete that folder by hand to start fresh, or use step 3 of
+  [uninstall.md](https://github.com/lorancecall/rmpp-packages/blob/main/docs/uninstall.md). Both remove only the
+  Type Folio mode choices; a pairing stays until you forget the device in Settings > Bluetooth (before uninstalling).
 - **Everything rmpp, and before a factory reset:** [uninstall.md](https://github.com/lorancecall/rmpp-packages/blob/main/docs/uninstall.md).
 
 ## Next to other mods
